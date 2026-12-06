@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main(void) {
+    int age;
+    float height;
+    char grade;
+
+    printf("Enter age, height, and grade: ");
+    scanf("%d %f %c", &age, &height, &grade);
+
+    printf("Age: %d\nHeight: %.2f\nGrade: %c\n",
+           age, height, grade);
+    return 0;
+}
