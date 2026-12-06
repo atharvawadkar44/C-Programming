@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main(void) {
+    int number = 42;
+    int *ptr = &number;
+    int **doublePtr = &ptr;
+
+    printf("Variable value: %d\n", number);
+    printf("Pointer value: %d\n", *ptr);
+    printf("Double pointer value: %d\n", **doublePtr);
+
+    return 0;
+}
